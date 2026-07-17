@@ -1,0 +1,14 @@
+# Baseline Windows 10/11 compliance policy.
+# See Microsoft Graph docs for the full windows10CompliancePolicy schema:
+# https://learn.microsoft.com/graph/api/resources/intune-deviceconfig-windows10compliancepolicy
+
+"@odata.type": "#microsoft.graph.windows10CompliancePolicy"
+displayName: "Baseline - Windows Compliance"
+description: "Minimum security baseline for Windows endpoints (password, encryption, OS version)."
+passwordRequired: true
+passwordMinimumLength: 8
+passwordRequiredType: "alphanumeric"
+storageRequireEncryption: true
+osMinimumVersion: "10.0.19041"
+activeFirewallRequired: true
+antivirusRequired: true
